@@ -1,0 +1,80 @@
+# How to?
+## Start the backend server
+
+```bash
+cd backend/
+npm i # install node modules
+npm run start # start the backend
+```
+
+## Start the frontend server
+
+```bash
+cd frontend/
+npm i # install node modules
+npm run start # start the backend
+```
+
+# Prettier & ESLint
+
+In order to keep a clean and coherent way of formatting files, Prettier and ESlint have been added to the development dependencies, be sure to run them from time to time. On Visual Studio Code, you can activate Prettier when you save a file by following [this tutorial](https://www.alphr.com/use-prettier-vs-code/).
+
+# Branch usage
+
+The two default branches are master and dev as follows:
+
+```mermaid
+%%{init: {'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel':true,'mainBranchName': 'master'}} }%%
+gitGraph
+    commit
+    commit
+    branch dev
+    checkout dev
+    commit
+    commit
+    branch awesome-feature
+    checkout awesome-feature
+    commit
+```
+
+When a new feature is needed (or a fix for a bug), create a new branch (with an as explicit as possible name) and don't forget to create a pull request and add reviewers:
+
+```mermaid
+%%{init: {'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel':true,'mainBranchName': 'master'}} }%%
+gitGraph
+    commit
+    commit
+    branch dev
+    checkout dev
+    commit
+    commit
+    branch awesome-feature
+    checkout awesome-feature
+    commit
+    checkout dev
+    commit
+    checkout awesome-feature
+    commit
+```
+
+When everything is done, reviewed, and the CI is successful, merge in `dev`:
+
+```mermaid
+%%{init: {'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel':true,'mainBranchName': 'master'}} }%%
+gitGraph
+    commit
+    commit
+    branch dev
+    checkout dev
+    commit
+    commit
+    branch awesome-feature
+    checkout awesome-feature
+    commit
+    checkout dev
+    commit
+    checkout awesome-feature
+    commit
+    checkout dev
+    merge awesome-feature
+```
