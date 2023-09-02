@@ -1,3 +1,8 @@
+# Repositories
+
+* Our project repository: https://github.com/DTU-SE-Group-D/LiRA-Viz
+* Original code repository: https://github.com/DTU-SE-Group-D/LiRA-Vis-Original
+
 # Course related links
 
 * DTU Learn course: https://learn.inside.dtu.dk/d2l/home/167897
@@ -15,5 +20,3 @@
 * Wiki home page: https://github.com/DTU-SE-Group-D/LiRA-Viz/wiki
 * Board: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/1
 * Deadlines timeline: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/2 
-* Our project repository: https://github.com/DTU-SE-Group-D/LiRA-Viz
-* Original code repository: https://github.com/DTU-SE-Group-D/LiRA-Vis-Original
