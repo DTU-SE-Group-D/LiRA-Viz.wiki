@@ -7,11 +7,13 @@
 # Programming related links
 
 * Install Node.js (use version 18): https://nodejs.org/en/download
-* React Developper Tools: https://addons.mozilla.org/en-US/firefox/addon/react-devtools/ https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
+* React Developer Tools: https://addons.mozilla.org/en-US/firefox/addon/react-devtools/ https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
+* React Tutorial for Beginners: https://www.youtube.com/watch?v=SqcY0GlETPk
 
 # Project Management related links
 
 * Wiki home page: https://github.com/DTU-SE-Group-D/LiRA-Viz/wiki
 * Board: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/1
-* Gant: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/2 
-
+* Deadlines timeline: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/2 
+* Our project repository: https://github.com/DTU-SE-Group-D/LiRA-Viz
+* Original code repository: https://github.com/DTU-SE-Group-D/LiRA-Vis-Original
