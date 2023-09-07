@@ -78,3 +78,15 @@ gitGraph
     checkout dev
     merge awesome-feature
 ```
+# Unit testing: Jest
+
+To prevent breaking things when adding or modifying new features, we can add unit tests. The goal of these tests is to verify that a specific part (functions, components, API endpoints...) of the software is working as it supposes to work. I can be tricky, especially for the frontend to implement tests, but in the end it's really helpful to catch bugs before they have a large impact and to reduce debug time.
+
+Jest is a package that allows devs to create tests. Usually, it will consist of a first part where the environment is created, then a call to the functionalities being tested and finally a verification of the outputs/actions of these functionalities.
+
+Here are some examples of what can be done with React.js: [Default example with React.js](frontend/src/App.test.tsx), [Jest documentation on snapshot testing](https://jestjs.io/docs/tutorial-react#snapshot-testing) and [Jest documentation DOM testing](https://jestjs.io/docs/tutorial-react#dom-testing)
+
+Here are some examples for the backend: [Default example with NestJS](backend/test/app.e2e-spec.ts), [NestJS tutorial](https://docs.nestjs.com/fundamentals/testing) (skip installation part)
+
+
+ 
