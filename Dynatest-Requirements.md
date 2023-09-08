@@ -13,7 +13,7 @@
 * Navigation based on road names, road ID, address, etc. 
 * User authentication based on Azure AD B2C
 
-###  Possible additions (given in Dynatest pres.)
+###  Possible additions 
 * Cloud storage integration with a per-customer separation of data. 
 * Data-cleanup policies (automatic delete/archive data, avoid duplicate data, etc.) 
 * Local data storage integration
