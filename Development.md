@@ -84,9 +84,9 @@ To prevent breaking things when adding or modifying new features, we can add uni
 
 Jest is a package that allows devs to create tests. Usually, it will consist of a first part where the environment is created, then a call to the functionalities being tested and finally a verification of the outputs/actions of these functionalities.
 
-Here are some examples of what can be done with React.js: [Default example with React.js](frontend/src/App.test.tsx), [Jest documentation on snapshot testing](https://jestjs.io/docs/tutorial-react#snapshot-testing) and [Jest documentation DOM testing](https://jestjs.io/docs/tutorial-react#dom-testing)
+Here are some examples of what can be done with React.js: [Default example with React.js](https://github.com/DTU-SE-Group-D/LiRA-Viz/blob/master/frontend/src/App.test.tsx), [Jest documentation on snapshot testing](https://jestjs.io/docs/tutorial-react#snapshot-testing) and [Jest documentation DOM testing](https://jestjs.io/docs/tutorial-react#dom-testing)
 
-Here are some examples for the backend: [Default example with NestJS](backend/test/app.e2e-spec.ts), [NestJS tutorial](https://docs.nestjs.com/fundamentals/testing) (skip installation part)
+Here are some examples for the backend: [Default example with NestJS](https://github.com/DTU-SE-Group-D/LiRA-Viz/blob/master/backend/test/app.e2e-spec.ts), [NestJS tutorial](https://docs.nestjs.com/fundamentals/testing) (skip installation part)
 
 
  
