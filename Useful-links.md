@@ -2,6 +2,7 @@
 
 * Our project repository: https://github.com/DTU-SE-Group-D/LiRA-Viz
 * Original code repository: https://github.com/DTU-SE-Group-D/LiRA-Vis-Original
+* Documentation: https://dtu-se-group-d.github.io/LiRA-Viz/
 
 # Course related links
 
