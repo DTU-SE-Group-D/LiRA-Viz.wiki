@@ -1,20 +1,3 @@
-# How to?
-## Start the backend server
-
-```bash
-cd backend/
-npm i # install node modules
-npm run start # start the backend
-```
-
-## Start the frontend server
-
-```bash
-cd frontend/
-npm i # install node modules
-npm run start # start the backend
-```
-
 # Prettier & ESLint
 
 In order to keep a clean and coherent way of formatting files, Prettier and ESlint have been added to the development dependencies, be sure to run them from time to time. On Visual Studio Code, you can activate Prettier when you save a file by following [this tutorial](https://www.alphr.com/use-prettier-vs-code/).
