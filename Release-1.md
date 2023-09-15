@@ -14,4 +14,5 @@ Reworking main map page:
 * Show survey on the map (potentially add switch that switches from map view to images)
 * GPS points with road images
 * Plot(s) of data
+* Add back button to return to main map.
 
