@@ -1,8 +1,8 @@
-### Open VPN
+## Open VPN
 
 Open OpenVPN and tunnel TunnelBlick to connect to DTU Compute
 
-### Access VM
+## Access VM
 
 To access our VM using a _ssh connection_ open terminal/command prompt and type
 
@@ -10,7 +10,7 @@ To access our VM using a _ssh connection_ open terminal/command prompt and type
 
 then access using your DTU password
 
-### Configuring the Server
+## Configuring the Server
 
 This is required in order to install Node.js (version 18, _NODE_MAJOR=18_) and create the correct directories.\
 _This has already been configured and there is no need to repeat._
@@ -28,7 +28,7 @@ sudo apt-get install nodejs -y
 node -v                                       //to check the installed version
 ```
 
-#### Configuring git
+### Configuring git
 
 Now we need to clone our Repo to the server.\
 _This has already been configured_.
@@ -42,7 +42,7 @@ Then type
 
 If needed `git checkout dev` to checkout to the dev-branch
 
-#### Starting the web app 
+## Starting the web app 
 
 Then by using the **npm** command (it is a software registry installed with Node.js) we can download the **pm2** manager (it is an advanced process manager for NodeJS applications that allows you quickly start, control, or stop your node processes). Type:
 
@@ -65,7 +65,8 @@ Some useful prompts are:
 * `pm2 delete [#pid]`
 >to delete the process with pid number [#pid]
 
-##### Frontend
+___
+### Frontend
 To serve the frontend app, navigate into the frontend folder and type:
 ```bash
 REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production pm2 serve build/ 3000 --spa -n frontend
@@ -82,7 +83,7 @@ where:
 And build the frontend app:
 `npm run build`
 
-##### Backend
+### Backend
 To start the backend, navigate into the backend folder and type
 ```bash
 pm2 start dist/main.js 3002 -n backend
@@ -94,4 +95,5 @@ where:
 - `3002` the port number
 - `-n backend` defining the app name
 
+---
 Now the web app is up and running. :)
