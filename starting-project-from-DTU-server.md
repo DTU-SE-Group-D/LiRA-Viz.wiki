@@ -75,6 +75,8 @@ where:
 - `--spa` meaning it is a single page application
 - `-n frontend` defining the app name
 
+And build the frontend app:
+`npm run build`
 
 To start the backend, navigate into the backend folder and type:\
 `pm2 start dist/main.js 3002 -n backend`\
