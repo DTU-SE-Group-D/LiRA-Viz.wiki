@@ -64,7 +64,7 @@ Some useful prompts are:
 >to delete the process with pid number [#pid]
 
 
-To serve the frontend app, navigate into the frontend folder and type:\
+To serve the frontend app, navigate into the frontend folder and type:
 ```bash
 REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production pm2 serve build/ 3000 --spa -n frontend
 ```
@@ -80,8 +80,8 @@ where:
 And build the frontend app:
 `npm run build`
 
-To start the backend, navigate into the backend folder and type:\
-```
+To start the backend, navigate into the backend folder and type
+```bash
 pm2 start dist/main.js 3002 -n backend
 ```
 where:
