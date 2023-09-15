@@ -65,7 +65,9 @@ Some useful prompts are:
 
 
 To serve the frontend app, navigate into the frontend folder and type:\
-`REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production pm2 serve build/ 3000 --spa -n frontend`\
+```bash
+REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production pm2 serve build/ 3000 --spa -n frontend
+```
 where:
 - the first two parameters are env vars
 - `pm2` command to start and manage Node.js applications using PM2
@@ -79,7 +81,9 @@ And build the frontend app:
 `npm run build`
 
 To start the backend, navigate into the backend folder and type:\
-`pm2 start dist/main.js 3002 -n backend`\
+```
+pm2 start dist/main.js 3002 -n backend
+```
 where:
 - `pm2` command to start and manage Node.js applications using PM2
 - `start` command within PM2 used to start a Node.js application
