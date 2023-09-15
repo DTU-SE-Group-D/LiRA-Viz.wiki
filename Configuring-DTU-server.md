@@ -13,7 +13,7 @@ then access using your DTU password
 ## Configuring the Server
 
 This is required in order to install Node.js (version 18, _NODE_MAJOR=18_) and create the correct directories.\
-_This has already been configured and there is no need to repeat._
+_**This has already been configured and there is no need to repeat.**_
 
 ```bash
 curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
@@ -31,7 +31,7 @@ node -v                                       //to check the installed version
 ### Configuring git
 
 Now we need to clone our Repo to the server.\
-_This has already been configured_.
+_**This has already been configured.**_
 
 `git clone https://github.com/DTU-SE-Group-D/LiRA-Viz.git`
 
