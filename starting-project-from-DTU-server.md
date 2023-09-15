@@ -42,6 +42,8 @@ Then type
 
 If needed `git checkout dev` to checkout to the dev-branch
 
+#### Starting the web app 
+
 Then by using the **npm** command (it is a software registry installed with Node.js) we can download the **pm2** manager (it is an advanced process manager for NodeJS applications that allows you quickly start, control, or stop your node processes). Type:
 
 ` sudo npm i -g pm2`
@@ -63,7 +65,7 @@ Some useful prompts are:
 * `pm2 delete [#pid]`
 >to delete the process with pid number [#pid]
 
-
+##### Frontend
 To serve the frontend app, navigate into the frontend folder and type:
 ```bash
 REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production pm2 serve build/ 3000 --spa -n frontend
@@ -80,6 +82,7 @@ where:
 And build the frontend app:
 `npm run build`
 
+##### Backend
 To start the backend, navigate into the backend folder and type
 ```bash
 pm2 start dist/main.js 3002 -n backend
