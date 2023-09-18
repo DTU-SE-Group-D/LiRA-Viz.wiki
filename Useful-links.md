@@ -1,9 +1,9 @@
-# Repositories
+# Repositories/Contents
 
 * Our project repository: https://github.com/DTU-SE-Group-D/LiRA-Viz
 * Original code repository: https://github.com/DTU-SE-Group-D/LiRA-Vis-Original
 * Documentation: https://dtu-se-group-d.github.io/LiRA-Viz/
-* Google drive: https://drive.google.com/drive/u/0/folders/1l55ame94-90-SFtjKtRuyUUPLZ7URc-d
+* Google Drive: https://drive.google.com/drive/u/0/folders/1l55ame94-90-SFtjKtRuyUUPLZ7URc-d
 
 # Course related links
 
