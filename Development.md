@@ -9,15 +9,15 @@ The two default branches are master and dev as follows:
 ```mermaid
 %%{init: {'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel':true,'mainBranchName': 'master'}} }%%
 gitGraph
-    commit
-    commit
+    commit id: "0"
+    commit id: "1"
     branch dev
     checkout dev
-    commit
-    commit
+    commit id: "2"
+    commit id: "3"
     branch awesome-feature
     checkout awesome-feature
-    commit
+    commit id: "4"
 ```
 
 When a new feature is needed (or a fix for a bug), create a new branch (with an as explicit as possible name) and don't forget to create a pull request and add reviewers:
@@ -25,42 +25,39 @@ When a new feature is needed (or a fix for a bug), create a new branch (with an 
 ```mermaid
 %%{init: {'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel':true,'mainBranchName': 'master'}} }%%
 gitGraph
-    commit
-    commit
+    commit id: "0"
+    commit id: "1"
     branch dev
     checkout dev
-    commit
-    commit
+    commit id: "2"
+    commit id: "3"
     branch awesome-feature
     checkout awesome-feature
-    commit
+    commit id: "4"
     checkout dev
-    commit
+    commit id: "5"
     checkout awesome-feature
-    commit
+    commit id: "6"
 ```
 
-When everything is done, reviewed, and the CI is successful, merge in `dev`:
+When everything is done, reviewed, and the CI is successful, ask GitHub to merge in `dev` via the pull request*:
 
 ```mermaid
 %%{init: {'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel':true,'mainBranchName': 'master'}} }%%
 gitGraph
-    commit
-    commit
+    commit id: "0"
+    commit id: "1"
     branch dev
     checkout dev
-    commit
-    commit
-    branch awesome-feature
-    checkout awesome-feature
-    commit
-    checkout dev
-    commit
-    checkout awesome-feature
-    commit
-    checkout dev
-    merge awesome-feature
+    commit id: "2"
+    commit id: "3"
+    commit id: "5"
+    commit id: "4"
+    commit id: "6"
 ```
+
+_*GitHub will actually rebase (put your branch on top of dev) and merge to keep the git history linear._
+
 # Unit testing: Jest
 
 To prevent breaking things when adding or modifying new features, we can add unit tests. The goal of these tests is to verify that a specific part (functions, components, API endpoints...) of the software is working as it supposes to work. I can be tricky, especially for the frontend to implement tests, but in the end it's really helpful to catch bugs before they have a large impact and to reduce debug time.
