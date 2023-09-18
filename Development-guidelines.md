@@ -1,3 +1,59 @@
+# Actions (pipelines)
+
+Actions run tasks to ensure the quality of the code.
+
+Here is the workflow to build and test the frontend and the backend
+```mermaid
+flowchart TD
+
+    subgraph frontend
+        dep[Install dependencies] --> prettier[Run prettier]
+        -->Build[Build the frontend]
+        -->tests[Run the tests]
+    end
+
+    subgraph backend
+        bdep[Install dependencies] --> bprettier[Run prettier]
+        -->bBuild[Build the frontend]
+        -->btests[Run the tests]
+        -->btestsee[Run the end-to-end tests]
+    end
+```
+
+And the following workflow is for the documentation
+```mermaid
+flowchart LR
+
+    subgraph frontend[Build frontend documentation]
+        dep[Install dependencies] --> build[Build documenation]
+        -->permissions[Fix files permissions]
+        -->save[Save files as an artifact]
+    end
+
+    subgraph backend[Build backend documentation]
+        bdep[Install dependencies] --> bbuild[Build documenation]
+        -->bpermissions[Fix files permissions]
+        -->bsave[Save files as an artifact]
+    end
+
+    frontend --> aggregate
+    backend --> aggregate
+
+    subgraph aggregate[Aggregate documentation]
+        download[Download artifacts]
+        --> checkout[Download the doc-builder repo]
+        --> order[Reorder files]
+        --> fsave[Save files as an artifact named github-pages]
+    end
+
+    aggregate -->|if push is on dev branch| deploy
+
+    subgraph deploy[Deploy documentation]
+        pages[Deploy github-pages artifact to GitHub Pages]
+    end
+```
+
+
 # Prettier & ESLint
 
 In order to keep a clean and coherent way of formatting files, Prettier and ESlint have been added to the development dependencies, be sure to run them from time to time. On Visual Studio Code, you can activate Prettier when you save a file by following [this tutorial](https://www.alphr.com/use-prettier-vs-code/).
