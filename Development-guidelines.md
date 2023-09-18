@@ -64,9 +64,19 @@ To prevent breaking things when adding or modifying new features, we can add uni
 
 Jest is a package that allows devs to create tests. Usually, it will consist of a first part where the environment is created, then a call to the functionalities being tested and finally a verification of the outputs/actions of these functionalities.
 
-Here are some examples of what can be done with React.js: [Default example with React.js](https://github.com/DTU-SE-Group-D/LiRA-Viz/blob/master/frontend/src/App.test.tsx), [Jest documentation on snapshot testing](https://jestjs.io/docs/tutorial-react#snapshot-testing) and [Jest documentation DOM testing](https://jestjs.io/docs/tutorial-react#dom-testing)
+Here are some examples of what can be done with React.js: [Default example with React.js](https://github.com/DTU-SE-Group-D/LiRA-Viz/blob/dev/frontend/src/Components/Navbar.test.tsx), [Jest documentation on snapshot testing](https://jestjs.io/docs/tutorial-react#snapshot-testing) and [Jest documentation DOM testing](https://jestjs.io/docs/tutorial-react#dom-testing)
 
 Here are some examples for the backend: [Default example with NestJS](https://github.com/DTU-SE-Group-D/LiRA-Viz/blob/master/backend/test/app.e2e-spec.ts), [NestJS tutorial](https://docs.nestjs.com/fundamentals/testing) (skip installation part)
 
+# Connect to the production server without password (setup ssh keys)
 
- 
+* On your machine, create ssh keys using `ssh-keygen -t ed25519`. You'll be asked a path to save the key, either leave it as it is or change it if you already have a key at the default path (to list your keys, on Linux/macOS do `ls ~/.ssh`, on Windows `dir c:\\Users\\[your username]\\.ssh`). Leave the passphrase empty _(be aware that it means that anyone having access to this file could just copy it to use it)_.
+* Edit (and create if necessary) the `config` file in the `.ssh` in your user folder (on Linux/macOS in the `/home/[username]` folder, on Windows in the `c:\\Users\[username]`). In this file, add the following lines:
+```
+Host compute.dtu
+        Hostname se2-d.compute.dtu.dk
+        User [Your DTU username, for instance: s232496]
+        IdentityFile [The path to the file create ealier, for instance: ~/.ssh/id_ed25519]
+```
+* Finally, send the public key to the server using `ssh-copy-id -i [path of the file with .pub at the end, for instance: ~/.ssh/id_ed25519.pub] [DTU username]@se2-d.compute.dtu.dk`. **Mind the .pub at the end**.
+* Now, you can log into the server just by typing `ssh compute.dtu`!
