@@ -127,7 +127,7 @@ Here are some examples for the backend: [Default example with NestJS](https://gi
 # Connect to the production server without password (setup ssh keys)
 
 * On your machine, create ssh keys using `ssh-keygen -t ed25519`. You'll be asked a path to save the key, either leave it as it is or change it if you already have a key at the default path (to list your keys, on Linux/macOS do `ls ~/.ssh`, on Windows `dir c:\\Users\\[your username]\\.ssh`). Leave the passphrase empty _(be aware that it means that anyone having access to this file could just copy it to use it)_.
-* Edit (and create if necessary) the `config` file in the `.ssh` in your user folder (on Linux/macOS in the `/home/[username]` folder, on Windows in the `c:\\Users\[username]`). In this file, add the following lines:
+* Edit (and create if necessary) the `config` file in the `.ssh` folder in your user folder (on Linux/macOS in the `/home/[username]` folder, on Windows in the `c:\\Users\[username]`). In this file, add the following lines:
 ```
 Host compute.dtu
         Hostname se2-d.compute.dtu.dk
