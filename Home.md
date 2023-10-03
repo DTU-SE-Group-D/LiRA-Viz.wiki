@@ -1,6 +1,6 @@
 # Welcome to the LiRA-Viz wiki!
 
-This project aims to display the road conditions and allows the project owner to under the quality of the road networl.
+This project aims to display the road conditions and allows the project owner to under the quality of the road network.
 
 ## How to start the development environment
 
