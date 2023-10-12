@@ -12,7 +12,7 @@ then access using your DTU password
 
 Or if you have set up the ssh key just type
 
-'ssh compute.dtu' and you will connect automatically
+`ssh compute.dtu` and you will connect automatically
 
 ## Configuring the Server
 
