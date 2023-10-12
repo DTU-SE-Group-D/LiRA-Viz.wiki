@@ -117,12 +117,23 @@ And to pull the new commits:  `git pull`
 
 Go to the frontend folder and run:
 
+`npm install` if there are new dependencies to be installed and then:
+
 ```bash
 REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production npm run build
 ```
 
 Go to the backend folder and run
 
+`npm install` if there are new dependencies to be installed and then:
+
 ```bash
 NODE_ENV=production npm run build
 ```
+
+
+Then go back to backend and frontend folder and run:
+
+`npm run start`
+
+(if there are already processes running on those ports just do pm2 
