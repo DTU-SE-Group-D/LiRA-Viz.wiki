@@ -10,6 +10,10 @@ To access our VM using a _ssh connection_ open terminal/command prompt and type
 
 then access using your DTU password
 
+Or if you have set up the ssh key just type
+
+'ssh compute.dtu' and you will connect automatically
+
 ## Configuring the Server
 
 This is required in order to install Node.js (version 18, _NODE_MAJOR=18_) and create the correct directories.\
