@@ -101,3 +101,28 @@ where:
 
 ---
 Now the web app is up and running. :)
+
+
+## Upload new dev version on the server
+
+Once the app is already running, to update the new version do the following:
+
+Navigate into the Lira-Viz folder.
+
+`git status` to see in which branch you are (should be `dev`). if not `git checkout dev`
+
+Then:   `git fetch`
+
+And to pull the new commits:  `git pull`
+
+Go to the frontend folder and run:
+
+```bash
+REACT_APP_BACKEND_URL_PROD=http://se2-d.compute.dtu.dk:3002 NODE_ENV=production npm run build
+```
+
+Go to the backend folder and run
+
+```bash
+NODE_ENV=production npm run build
+```
