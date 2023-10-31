@@ -21,5 +21,5 @@
 # Project Management related links
 
 * Wiki home page: https://github.com/DTU-SE-Group-D/LiRA-Viz/wiki
-* Board: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/5
+* Board: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/6
 * Deadlines timeline: https://github.com/orgs/DTU-SE-Group-D/projects/1/views/2 
