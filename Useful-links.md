@@ -9,7 +9,7 @@
 
 * DTU Learn course: https://learn.inside.dtu.dk/d2l/home/167897
 * LiRA PDF: https://learn.inside.dtu.dk/d2l/le/content/167897/viewContent/671462/View
-* Planning: https://learn.inside.dtu.dk/content/enforced/167897-OFFERING-683681/org/02162-e23-2023-28-09.pdf
+* Planning: https://learn.inside.dtu.dk/content/enforced/167897-OFFERING-683681/org/02162-e23-2023-11-06.pdf
 * Lira web page: http://liramap.compute.dtu.dk:3000/conditions
 
 # Programming related links
