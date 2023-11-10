@@ -22,6 +22,8 @@ npm i # install node modules
 REACT_APP_BACKEND_URL_DEV=http://localhost:3002 NODE_ENV=development npm run start # start the frontend
 ```
 
+if you want to see the pictures from Dynatest, you need to create a directory called `images` in the folder where you cloned this repository and set `IMAGE_PATH_FOR_DEV` to true.
+
 _See the deployment procedure on this [page](https://github.com/DTU-SE-Group-D/LiRA-Viz/wiki/Configuring-DTU-server)_
 
 _See development guidelines on this [page](https://github.com/DTU-SE-Group-D/LiRA-Viz/wiki/Development)_
